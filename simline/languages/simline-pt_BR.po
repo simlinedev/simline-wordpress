@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Simline 1.0.0\n"
-"Report-Msgid-Bugs-To: https://github.com/simlinedev/simline-wordpress/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/simlinedev/wordpress/issues\n"
 "Last-Translator: Simline <support@simline.dev>\n"
 "Language-Team: Simline <support@simline.dev>\n"
 "Language: pt_BR\n"

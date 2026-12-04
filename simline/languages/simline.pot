@@ -10,7 +10,7 @@ msgstr ""
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "POT-Creation-Date: 2026-12-03T22:24:13+00:00\n"
 "Project-Id-Version: Simline – SMS from your own phone 1.0.0\n"
-"Report-Msgid-Bugs-To: https://github.com/simlinedev/simline-wordpress/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/simlinedev/wordpress/issues\n"
 "X-Domain: simline\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
