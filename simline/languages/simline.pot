@@ -1,0 +1,862 @@
+# Copyright (C) 2026 Simline
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Simline <support@simline.dev>\n"
+"Last-Translator: Simline <support@simline.dev>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-03T22:24:13+00:00\n"
+"Project-Id-Version: Simline – SMS from your own phone 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/simlinedev/simline-wordpress/issues\n"
+"X-Domain: simline\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: simline.php:3
+msgid "Simline – SMS from your own phone"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: simline.php:4
+#: simline.php:10
+msgid "https://simline.dev/"
+msgstr ""
+
+#. Description of the plugin
+#: simline.php:5
+msgid "Text your customers from your own number through your Android phone: WooCommerce order texts, new-order alerts, form alerts and delivery status in the order notes."
+msgstr ""
+
+#. Author of the plugin
+#: simline.php:9
+#: admin/class-simline-admin.php:49
+msgid "Simline"
+msgstr ""
+
+#: admin/class-simline-admin.php:50
+msgid "Simline overview"
+msgstr ""
+
+#: admin/class-simline-admin.php:50
+msgid "Overview"
+msgstr ""
+
+#: admin/class-simline-admin.php:52
+#: admin/class-simline-admin.php:480
+msgid "Order texts"
+msgstr ""
+
+#: admin/class-simline-admin.php:54
+#: admin/class-simline-admin.php:692
+msgid "Alerts"
+msgstr ""
+
+#: admin/class-simline-admin.php:55
+#: admin/class-simline-admin.php:799
+msgid "Simline settings"
+msgstr ""
+
+#: admin/class-simline-admin.php:55
+#: admin/class-simline-admin.php:65
+#: includes/class-simline-woocommerce.php:414
+msgid "Settings"
+msgstr ""
+
+#. translators: 1: number of characters, 2: number of SMS.
+#: admin/class-simline-admin.php:92
+#, php-format
+msgid "%1$d characters · %2$d SMS"
+msgstr ""
+
+#: admin/class-simline-admin.php:93
+msgid "Unicode (emoji or non-Latin characters)"
+msgstr ""
+
+#: admin/class-simline-admin.php:94
+msgid "Sending…"
+msgstr ""
+
+#: admin/class-simline-admin.php:95
+msgid "The text could not be sent."
+msgstr ""
+
+#: admin/class-simline-admin.php:96
+msgid "Tip: without emoji and special characters, a text fits in fewer SMS."
+msgstr ""
+
+#: admin/class-simline-admin.php:97
+#: admin/class-simline-admin.php:651
+#: includes/class-simline-woocommerce.php:477
+msgid "Write a message first."
+msgstr ""
+
+#: admin/class-simline-admin.php:151
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: admin/class-simline-admin.php:220
+msgid "Not connected"
+msgstr ""
+
+#. translators: %s: phone name.
+#: admin/class-simline-admin.php:224
+#, php-format
+msgid "Connected · %s online"
+msgstr ""
+
+#: admin/class-simline-admin.php:226
+msgid "Connected to Simline"
+msgstr ""
+
+#: admin/class-simline-admin.php:231
+msgid "Manage"
+msgstr ""
+
+#: admin/class-simline-admin.php:231
+msgid "Connect"
+msgstr ""
+
+#. translators: %s: plugin version.
+#: admin/class-simline-admin.php:287
+#, php-format
+msgid "Text your customers from your own phone. v%s"
+msgstr ""
+
+#: admin/class-simline-admin.php:288
+msgid "Simline SMS"
+msgstr ""
+
+#: admin/class-simline-admin.php:292
+msgid "Connect your phone in three steps"
+msgstr ""
+
+#: admin/class-simline-admin.php:294
+msgid "Install the Simline app on the Android phone whose number you want to text from, and pair it at app.simline.dev."
+msgstr ""
+
+#: admin/class-simline-admin.php:295
+msgid "In the Simline dashboard, open Developers and create an API key with the \"send\" and \"read\" scopes."
+msgstr ""
+
+#: admin/class-simline-admin.php:296
+msgid "Paste the key in Simline settings here."
+msgstr ""
+
+#: admin/class-simline-admin.php:299
+msgid "Add your API key"
+msgstr ""
+
+#: admin/class-simline-admin.php:306
+msgid "Texts sent from this site, last 30 days"
+msgstr ""
+
+#. translators: %s: percentage of texts delivered.
+#: admin/class-simline-admin.php:311
+#, php-format
+msgid "%s%% delivered"
+msgstr ""
+
+#: admin/class-simline-admin.php:317
+msgid "Order updates"
+msgstr ""
+
+#: admin/class-simline-admin.php:319
+msgid "To customers who opted in"
+msgstr ""
+
+#: admin/class-simline-admin.php:322
+#: admin/class-simline-admin.php:349
+msgid "New order alerts"
+msgstr ""
+
+#: admin/class-simline-admin.php:324
+#: admin/class-simline-admin.php:504
+msgid "To your team"
+msgstr ""
+
+#: admin/class-simline-admin.php:328
+#: admin/class-simline-admin.php:359
+msgid "Form alerts"
+msgstr ""
+
+#: admin/class-simline-admin.php:334
+msgid "Features"
+msgstr ""
+
+#: admin/class-simline-admin.php:341
+msgid "WooCommerce order texts"
+msgstr ""
+
+#: admin/class-simline-admin.php:342
+msgid "Text customers who opted in at checkout when their order is paid, shipped or completed."
+msgstr ""
+
+#: admin/class-simline-admin.php:344
+msgid "Edit templates"
+msgstr ""
+
+#: admin/class-simline-admin.php:350
+msgid "Get a text on your own phone for every new order."
+msgstr ""
+
+#: admin/class-simline-admin.php:352
+msgid "Choose numbers"
+msgstr ""
+
+#: admin/class-simline-admin.php:360
+msgid "Contact Form 7 or WPForms: get a text when someone submits a form. Neither is active on this site."
+msgstr ""
+
+#: admin/class-simline-admin.php:360
+msgid "Get a text when someone submits a form."
+msgstr ""
+
+#: admin/class-simline-admin.php:362
+msgid "Configure"
+msgstr ""
+
+#: admin/class-simline-admin.php:368
+msgid "Recent texts from this site"
+msgstr ""
+
+#: admin/class-simline-admin.php:369
+msgid "Open in Simline"
+msgstr ""
+
+#: admin/class-simline-admin.php:374
+msgid "Trigger"
+msgstr ""
+
+#: admin/class-simline-admin.php:375
+#: admin/class-simline-admin.php:571
+#: includes/class-simline-woocommerce.php:431
+msgid "Message"
+msgstr ""
+
+#: admin/class-simline-admin.php:376
+#: includes/class-simline-woocommerce.php:424
+msgid "To"
+msgstr ""
+
+#: admin/class-simline-admin.php:377
+msgid "Status"
+msgstr ""
+
+#: admin/class-simline-admin.php:378
+msgid "When"
+msgstr ""
+
+#: admin/class-simline-admin.php:383
+msgid "No texts yet."
+msgstr ""
+
+#. translators: %s: order number.
+#: admin/class-simline-admin.php:394
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#. translators: %s: time difference, e.g. 5 mins.
+#: admin/class-simline-admin.php:410
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: admin/class-simline-admin.php:444
+msgid "Save"
+msgstr ""
+
+#: admin/class-simline-admin.php:460
+msgid "Saved."
+msgstr ""
+
+#: admin/class-simline-admin.php:480
+msgid "WooCommerce · text customers as their orders move, and alert your team."
+msgstr ""
+
+#: admin/class-simline-admin.php:482
+msgid "Order texts are turned off. Turn them on in the Overview."
+msgstr ""
+
+#: admin/class-simline-admin.php:485
+msgid "Order statuses"
+msgstr ""
+
+#: admin/class-simline-admin.php:486
+msgid "To customer"
+msgstr ""
+
+#: admin/class-simline-admin.php:499
+#: admin/class-simline-admin.php:509
+msgid "On"
+msgstr ""
+
+#: admin/class-simline-admin.php:499
+#: admin/class-simline-admin.php:509
+msgid "Off"
+msgstr ""
+
+#: admin/class-simline-admin.php:508
+msgid "New order"
+msgstr ""
+
+#. translators: %s: order status name.
+#: admin/class-simline-admin.php:524
+#, php-format
+msgid "Sent when an order's status changes to %s."
+msgstr ""
+
+#: admin/class-simline-admin.php:528
+msgid "Send this text"
+msgstr ""
+
+#: admin/class-simline-admin.php:533
+#: admin/class-simline-admin.php:827
+msgid "Send from"
+msgstr ""
+
+#: admin/class-simline-admin.php:537
+#: admin/class-simline-admin.php:829
+msgid "Any online phone (automatic)"
+msgstr ""
+
+#: admin/class-simline-admin.php:539
+msgid "Change"
+msgstr ""
+
+#: admin/class-simline-admin.php:545
+msgid "Only if the customer"
+msgstr ""
+
+#: admin/class-simline-admin.php:546
+msgid "Ticked \"Text me updates\" at checkout. Customers who reply STOP are never texted again."
+msgstr ""
+
+#: admin/class-simline-admin.php:550
+#: admin/class-simline-admin.php:895
+msgid "Send test to me"
+msgstr ""
+
+#: admin/class-simline-admin.php:551
+#: admin/class-simline-admin.php:749
+msgid "Save changes"
+msgstr ""
+
+#: admin/class-simline-admin.php:594
+msgid "Preview"
+msgstr ""
+
+#: admin/class-simline-admin.php:595
+msgid "Preview · order #1042"
+msgstr ""
+
+#: admin/class-simline-admin.php:630
+msgid "Template saved."
+msgstr ""
+
+#: admin/class-simline-admin.php:648
+msgid "Add your own number in Simline settings (\"Your number for tests\") first."
+msgstr ""
+
+#. translators: %s: phone number.
+#: admin/class-simline-admin.php:667
+#, php-format
+msgid "Test text sent to %s. Check your phone."
+msgstr ""
+
+#. translators: %s: shop name.
+#: admin/class-simline-admin.php:678
+#, php-format
+msgid "Test from %s: Simline is connected and texts go out from this phone."
+msgstr ""
+
+#: admin/class-simline-admin.php:692
+msgid "Texts to you and your team: new orders and form submissions."
+msgstr ""
+
+#: admin/class-simline-admin.php:697
+msgid "Your numbers"
+msgstr ""
+
+#: admin/class-simline-admin.php:700
+msgid "One or more numbers in international format, separated by commas. Alerts go to all of them."
+msgstr ""
+
+#: admin/class-simline-admin.php:705
+msgid "New orders"
+msgstr ""
+
+#: admin/class-simline-admin.php:707
+msgid "Text me when a new order is placed"
+msgstr ""
+
+#: admin/class-simline-admin.php:709
+msgid "Only for orders of at least"
+msgstr ""
+
+#: admin/class-simline-admin.php:713
+msgid "New order alert text"
+msgstr ""
+
+#. translators: %s: list of placeholders.
+#: admin/class-simline-admin.php:718
+#: admin/class-simline-admin.php:743
+#, php-format
+msgid "Placeholders: %s"
+msgstr ""
+
+#: admin/class-simline-admin.php:725
+msgid "Form submissions"
+msgstr ""
+
+#: admin/class-simline-admin.php:727
+msgid "Text me when someone submits a form"
+msgstr ""
+
+#: admin/class-simline-admin.php:731
+msgid "Works with Contact Form 7 and WPForms. Neither is active on this site."
+msgstr ""
+
+#. translators: %s: form plugins, e.g. Contact Form 7, WPForms.
+#: admin/class-simline-admin.php:734
+#, php-format
+msgid "Active on this site: %s. Every form sends an alert."
+msgstr ""
+
+#: admin/class-simline-admin.php:738
+msgid "Form alert text"
+msgstr ""
+
+#: admin/class-simline-admin.php:779
+msgid "Saved, but none of the numbers is valid. Use international format, like +33612345678."
+msgstr ""
+
+#: admin/class-simline-admin.php:781
+msgid "Alerts saved."
+msgstr ""
+
+#: admin/class-simline-admin.php:799
+msgid "Connect this site to your Simline workspace."
+msgstr ""
+
+#: admin/class-simline-admin.php:803
+msgid "Connection"
+msgstr ""
+
+#: admin/class-simline-admin.php:806
+#: admin/class-simline-admin.php:1001
+#: admin/class-simline-admin.php:1008
+msgid "API key"
+msgstr ""
+
+#: admin/class-simline-admin.php:810
+msgid "Set by SIMLINE_API_KEY in wp-config.php."
+msgstr ""
+
+#: admin/class-simline-admin.php:816
+msgid "A key is saved (encrypted). Paste a new one to replace it."
+msgstr ""
+
+#: admin/class-simline-admin.php:818
+msgid "Create a key with the \"send\" and \"read\" scopes in the Simline dashboard, under Developers."
+msgstr ""
+
+#: admin/class-simline-admin.php:821
+msgid "Open the dashboard"
+msgstr ""
+
+#: admin/class-simline-admin.php:830
+msgid "Leave empty to use any online phone and its default SIM. To always use one SIM, enter its number as saved in the Simline dashboard (Devices), or its SIM id (sim_…). A phone id (dev_…) uses that phone's default SIM."
+msgstr ""
+
+#: admin/class-simline-admin.php:835
+msgid "Texts"
+msgstr ""
+
+#: admin/class-simline-admin.php:838
+msgid "Shop name in texts"
+msgstr ""
+
+#: admin/class-simline-admin.php:842
+msgid "Your number for tests"
+msgstr ""
+
+#: admin/class-simline-admin.php:847
+msgid "Checkout opt-in text"
+msgstr ""
+
+#: admin/class-simline-admin.php:850
+msgid "Shown next to an unticked checkbox at checkout. Only customers who tick it get order texts. Say who will text them and that they can reply STOP: Simline stops texting anyone who does."
+msgstr ""
+
+#: admin/class-simline-admin.php:855
+msgid "Save settings"
+msgstr ""
+
+#: admin/class-simline-admin.php:859
+msgid "Connection test"
+msgstr ""
+
+#: admin/class-simline-admin.php:872
+msgid "Check the key, delivery updates and which phones have been sending."
+msgstr ""
+
+#: admin/class-simline-admin.php:875
+#: admin/class-simline-admin.php:1067
+msgid "Phones"
+msgstr ""
+
+#: admin/class-simline-admin.php:882
+msgid "online"
+msgstr ""
+
+#: admin/class-simline-admin.php:882
+msgid "offline"
+msgstr ""
+
+#: admin/class-simline-admin.php:887
+msgid "Phones and SIMs are paired and named in the Simline dashboard. The API key cannot list them, so this page shows the phones it has heard from."
+msgstr ""
+
+#: admin/class-simline-admin.php:891
+msgid "Test connection"
+msgstr ""
+
+#: admin/class-simline-admin.php:900
+msgid "Disconnect"
+msgstr ""
+
+#: admin/class-simline-admin.php:931
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-simline-admin.php:934
+msgid "That does not look like a Simline API key. Keys start with sl_live_."
+msgstr ""
+
+#: admin/class-simline-admin.php:947
+msgid "Key saved. Delivery updates by webhook could not be set up, so this site will check each text's status instead."
+msgstr ""
+
+#: admin/class-simline-admin.php:949
+msgid "Key saved and delivery updates turned on."
+msgstr ""
+
+#: admin/class-simline-admin.php:962
+msgid "Disconnected. The API key was deleted from this site."
+msgstr ""
+
+#: admin/class-simline-admin.php:973
+msgid "Connection tested."
+msgstr ""
+
+#. translators: %s: masked API key.
+#: admin/class-simline-admin.php:1010
+#, php-format
+msgid "%s works."
+msgstr ""
+
+#: admin/class-simline-admin.php:1028
+#: admin/class-simline-admin.php:1038
+#: admin/class-simline-admin.php:1047
+msgid "Delivery updates"
+msgstr ""
+
+#. translators: %s: reason from the API.
+#: admin/class-simline-admin.php:1030
+#, php-format
+msgid "No webhook (%s). This site will check each text's status a few times instead. Webhooks need the site to be reachable over https."
+msgstr ""
+
+#: admin/class-simline-admin.php:1040
+msgid "Webhook active: delivery reports arrive in the order notes."
+msgstr ""
+
+#: admin/class-simline-admin.php:1041
+msgid "The webhook was turned off in Simline (failing deliveries). Turn it back on in the Simline dashboard, under Developers."
+msgstr ""
+
+#. translators: %d: SIM slot number, starting at 1.
+#: admin/class-simline-admin.php:1058
+#, php-format
+msgid "SIM %d"
+msgstr ""
+
+#. translators: %s: list of phones and SIMs.
+#: admin/class-simline-admin.php:1064
+#, php-format
+msgid "Recent texts went out from: %s."
+msgstr ""
+
+#: admin/class-simline-admin.php:1069
+msgid "No text sent with this workspace yet. Use \"Send test to me\" to check that a phone is online."
+msgstr ""
+
+#: includes/class-simline-api-error.php:101
+msgid "Could not reach Simline. Check that this site can make outgoing HTTPS requests."
+msgstr ""
+
+#: includes/class-simline-api-error.php:103
+msgid "The Simline API key is invalid or was revoked. Add a new key in Simline settings."
+msgstr ""
+
+#: includes/class-simline-api-error.php:105
+msgid "The Simline API key is missing a permission. Create a key with both the \"send\" and \"read\" scopes."
+msgstr ""
+
+#: includes/class-simline-api-error.php:107
+msgid "The customer replied STOP and opted out of texts. They can opt back in by texting START."
+msgstr ""
+
+#: includes/class-simline-api-error.php:109
+msgid "No phone could send the text. Open the Simline app on your phone and check it is connected."
+msgstr ""
+
+#: includes/class-simline-api-error.php:111
+msgid "The Simline app on your phone is out of date and must be updated before it can send."
+msgstr ""
+
+#: includes/class-simline-api-error.php:113
+msgid "This month's texts on your Simline plan are used up."
+msgstr ""
+
+#: includes/class-simline-api-error.php:116
+msgid "Today's sending limit for your Simline workspace is reached. The text will be tried again later."
+msgstr ""
+
+#: includes/class-simline-api-error.php:119
+msgid "Sending is paused for your Simline workspace. Contact Simline support."
+msgstr ""
+
+#: includes/class-simline-api-error.php:121
+msgid "Your phone's connection could not take the text. It will be tried again."
+msgstr ""
+
+#. translators: %s: the API's explanation, in English.
+#: includes/class-simline-api-error.php:124
+#, php-format
+msgid "Simline refused the text: %s"
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: the API's explanation, in English.
+#: includes/class-simline-api-error.php:127
+#, php-format
+msgid "Simline error (%1$d): %2$s"
+msgstr ""
+
+#: includes/class-simline-plugin.php:88
+msgid "Waiting"
+msgstr ""
+
+#: includes/class-simline-plugin.php:89
+msgid "Queued"
+msgstr ""
+
+#: includes/class-simline-plugin.php:90
+msgid "Sent to phone"
+msgstr ""
+
+#: includes/class-simline-plugin.php:91
+msgid "Sending"
+msgstr ""
+
+#: includes/class-simline-plugin.php:92
+msgid "Sent"
+msgstr ""
+
+#: includes/class-simline-plugin.php:93
+msgid "Delivered"
+msgstr ""
+
+#: includes/class-simline-plugin.php:94
+msgid "Failed"
+msgstr ""
+
+#: includes/class-simline-plugin.php:95
+msgid "Skipped"
+msgstr ""
+
+#. translators: %s: order status, e.g. Processing.
+#: includes/class-simline-plugin.php:112
+#, php-format
+msgid "Order update (%s)"
+msgstr ""
+
+#: includes/class-simline-plugin.php:114
+msgid "New order alert"
+msgstr ""
+
+#: includes/class-simline-plugin.php:116
+msgid "Manual"
+msgstr ""
+
+#. translators: %s: form name.
+#: includes/class-simline-plugin.php:119
+#, php-format
+msgid "Form alert (%s)"
+msgstr ""
+
+#: includes/class-simline-plugin.php:119
+msgid "Form alert"
+msgstr ""
+
+#: includes/class-simline-plugin.php:121
+msgid "Test"
+msgstr ""
+
+#: includes/class-simline-settings.php:88
+msgid "Hi {first_name}, we have your order #{order_number} ({order_total}) and are waiting for payment. {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:90
+msgid "Hi {first_name}, thanks for your order #{order_number} ({order_total})! We are getting it ready. {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:92
+msgid "Hi {first_name}, your order #{order_number} is on hold until we confirm payment. {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:94
+msgid "Hi {first_name}, good news: your order #{order_number} is on its way. {tracking_url} {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:96
+msgid "Hi {first_name}, your order #{order_number} was cancelled. Reply to this text if you have a question. {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:98
+msgid "Hi {first_name}, your order #{order_number} was refunded. {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:100
+msgid "Hi {first_name}, the payment for order #{order_number} did not go through. Reply to this text and we will help. {shop_name}"
+msgstr ""
+
+#: includes/class-simline-settings.php:139
+msgid "New order #{order_number} from {first_name} {last_name}: {order_total}."
+msgstr ""
+
+#: includes/class-simline-settings.php:149
+msgid "New \"{form_name}\" submission on {shop_name}: {fields}"
+msgstr ""
+
+#. translators: %s: shop name.
+#: includes/class-simline-settings.php:163
+#, php-format
+msgid "Text me updates about this order from %s. Reply STOP at any time to opt out."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-simline-webhook.php:137
+#, php-format
+msgid "WordPress: %s"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:153
+msgid "Alex"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:154
+msgid "Martin"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:157
+msgid "Processing"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:235
+msgid "Simline: no order texts for this order, the customer did not opt in at checkout."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:242
+msgid "Simline: the order text was not sent because the billing phone number is missing or not valid."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:381
+msgid "Opted in to order texts"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:381
+msgid "Did not opt in to order texts"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:382
+msgid "Texts:"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:395
+#: includes/class-simline-woocommerce.php:436
+msgid "Send text"
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:412
+msgid "Connect Simline to text customers from your phone."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:428
+msgid "This customer did not opt in to order texts. Only send a text they expect, like a reply about this order."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:463
+msgid "You are not allowed to text this customer."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:467
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:474
+msgid "Enter the number in international format, like +33612345678."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:492
+msgid "This text was already sent."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:497
+msgid "Simline could not be reached right now. The text will be sent automatically in a few minutes."
+msgstr ""
+
+#. translators: 1: phone number, 2: staff member's name, 3: the text.
+#: includes/class-simline-woocommerce.php:509
+#, php-format
+msgid "Simline: text sent to %1$s by %2$s: \"%3$s\""
+msgstr ""
+
+#. translators: %s: phone number.
+#: includes/class-simline-woocommerce.php:514
+#, php-format
+msgid "Sent to %s. Delivery will show in the order notes."
+msgstr ""
+
+#. translators: 1: which text, e.g. "Order update (Processing)", 2: phone number.
+#: includes/class-simline-woocommerce.php:538
+#, php-format
+msgid "Simline: %1$s text delivered to %2$s."
+msgstr ""
+
+#. translators: 1: which text, 2: phone number.
+#: includes/class-simline-woocommerce.php:542
+#, php-format
+msgid "Simline: %1$s text sent to %2$s (this phone does not report delivery)."
+msgstr ""
+
+#. translators: 1: which text, 2: phone number, 3: error code from the phone.
+#: includes/class-simline-woocommerce.php:546
+#, php-format
+msgid "Simline: %1$s text to %2$s failed (%3$s)."
+msgstr ""
+
+#: includes/class-simline-woocommerce.php:546
+msgid "unknown error"
+msgstr ""
+
+#. translators: 1: which text, 2: phone number, 3: reason.
+#: includes/class-simline-woocommerce.php:571
+#, php-format
+msgid "Simline: %1$s text to %2$s was not sent. %3$s"
+msgstr ""

@@ -1,0 +1,457 @@
+/* Simline admin. WordPress admin styles first; the Simline green only as an accent. */
+.simline-wrap {
+	--simline-accent: #12513f;
+	--simline-accent-muted: #dcebe4;
+	--simline-border: #dcdcde;
+	max-width: 1280px;
+}
+
+.simline-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin: 12px 0 16px;
+}
+
+.simline-header h1 {
+	padding: 0;
+	margin: 0;
+}
+
+.simline-header .description {
+	margin: 2px 0 0;
+}
+
+.simline-header-text {
+	flex: 1 1 auto;
+}
+
+.simline-logo {
+	width: 36px;
+	height: 36px;
+	font-size: 22px;
+	line-height: 36px;
+	text-align: center;
+	color: #fff;
+	background: var(--simline-accent);
+	border-radius: 8px;
+}
+
+.simline-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 4px 4px 4px 12px;
+	padding-inline: 12px 4px;
+	background: #fff;
+	border: 1px solid var(--simline-border);
+	border-radius: 999px;
+}
+
+.simline-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #a7aaad;
+}
+
+.simline-pill.is-connected .simline-dot,
+.simline-dot.is-online {
+	background: #00a32a;
+}
+
+.simline-pill.is-disconnected .simline-dot {
+	background: #d63638;
+}
+
+.simline-card {
+	background: #fff;
+	border: 1px solid var(--simline-border);
+	border-radius: 4px;
+	padding: 16px;
+	box-sizing: border-box;
+}
+
+.simline-setup {
+	margin-bottom: 16px;
+	border-inline-start: 4px solid var(--simline-accent);
+}
+
+.simline-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.simline-stat {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 16px;
+	background: #fff;
+	border: 1px solid var(--simline-border);
+	border-radius: 4px;
+}
+
+.simline-stat.is-accent {
+	background: var(--simline-accent);
+	border-color: var(--simline-accent);
+	color: #fff;
+}
+
+.simline-stat-value {
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.simline-stat-meta,
+.simline-stat-label {
+	font-size: 13px;
+	color: #50575e;
+}
+
+.simline-stat.is-accent .simline-stat-meta,
+.simline-stat.is-accent .simline-stat-label {
+	color: #dcebe4;
+}
+
+.simline-features {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 12px;
+}
+
+.simline-feature {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+}
+
+.simline-feature h3 {
+	margin: 0 0 4px;
+	font-size: 14px;
+}
+
+.simline-feature p {
+	margin: 0 0 6px;
+}
+
+.simline-feature-text {
+	flex: 1 1 auto;
+}
+
+.simline-feature-icon {
+	width: 36px;
+	height: 36px;
+	line-height: 36px;
+	text-align: center;
+	color: var(--simline-accent);
+	background: var(--simline-accent-muted);
+	border-radius: 6px;
+	flex: 0 0 auto;
+}
+
+/* Switch: a real checkbox, visually a toggle. */
+.simline-switch {
+	position: relative;
+	display: inline-block;
+	flex: 0 0 auto;
+	width: 36px;
+	height: 20px;
+}
+
+.simline-switch input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+	z-index: 1;
+}
+
+.simline-switch-track {
+	position: absolute;
+	inset: 0;
+	background: #c3c4c7;
+	border-radius: 999px;
+	transition: background 0.15s;
+}
+
+.simline-switch-track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	inset-inline-start: 3px;
+	width: 14px;
+	height: 14px;
+	background: #fff;
+	border-radius: 50%;
+	transition: inset-inline-start 0.15s;
+}
+
+.simline-switch input:checked + .simline-switch-track {
+	background: var(--simline-accent);
+}
+
+.simline-switch input:checked + .simline-switch-track::after {
+	inset-inline-start: 19px;
+}
+
+.simline-switch input:focus-visible + .simline-switch-track {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1;
+}
+
+.simline-section-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	margin-top: 24px;
+}
+
+.simline-table .simline-body-cell {
+	max-width: 480px;
+	white-space: pre-line;
+}
+
+.simline-status-delivered,
+.simline-status-sent {
+	color: #008a20;
+}
+
+.simline-status-failed {
+	color: #d63638;
+}
+
+/* Order texts editor. */
+.simline-editor-layout {
+	display: grid;
+	grid-template-columns: 240px minmax(0, 1fr) 260px;
+	gap: 16px;
+	align-items: start;
+}
+
+@media (max-width: 1100px) {
+	.simline-editor-layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+.simline-list {
+	padding: 0;
+	overflow: hidden;
+}
+
+.simline-list ul {
+	margin: 0;
+}
+
+.simline-list li {
+	margin: 0;
+	border-top: 1px solid #f0f0f1;
+}
+
+.simline-list li a {
+	display: flex;
+	justify-content: space-between;
+	padding: 10px 14px;
+	text-decoration: none;
+	color: #1d2327;
+	border-inline-start: 3px solid transparent;
+}
+
+.simline-list li.is-current a {
+	background: var(--simline-accent-muted);
+	border-inline-start-color: var(--simline-accent);
+	font-weight: 600;
+}
+
+.simline-list-head {
+	margin: 0;
+	padding: 10px 14px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #50575e;
+	background: #f6f7f7;
+}
+
+.simline-preview .simline-list-head {
+	background: none;
+	padding-inline: 0;
+}
+
+.simline-onoff {
+	font-size: 12px;
+	color: #787c82;
+}
+
+.simline-onoff.is-on {
+	color: #008a20;
+}
+
+.simline-editor-head {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.simline-editor-head h2 {
+	margin: 0;
+}
+
+.simline-field-label {
+	display: block;
+	font-weight: 600;
+	margin: 12px 0 6px;
+}
+
+.simline-chips-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 8px;
+	margin-top: 6px;
+}
+
+.simline-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.simline-chip code {
+	background: none;
+	padding: 0;
+	font-size: 12px;
+}
+
+.simline-fields-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+.simline-fields-row p {
+	margin: 0;
+}
+
+.simline-actions {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.simline-check .simline-actions {
+	justify-content: flex-start;
+}
+
+.simline-phone {
+	border: 8px solid #1d2327;
+	border-radius: 28px;
+	background: #fff;
+	min-height: 360px;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+
+.simline-phone-head {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	padding: 16px 8px 10px;
+	border-bottom: 1px solid #f0f0f1;
+	font-size: 12px;
+}
+
+.simline-avatar {
+	width: 32px;
+	height: 32px;
+	line-height: 32px;
+	text-align: center;
+	border-radius: 50%;
+	background: var(--simline-accent-muted);
+	color: var(--simline-accent);
+	font-weight: 600;
+	font-size: 11px;
+}
+
+.simline-phone-body {
+	flex: 1 1 auto;
+	display: flex;
+	align-items: flex-end;
+	padding: 10px;
+}
+
+.simline-bubble {
+	margin: 0;
+	padding: 8px 12px;
+	background: #f0f0f1;
+	border-radius: 14px;
+	font-size: 13px;
+	white-space: pre-line;
+	overflow-wrap: anywhere;
+	max-width: 90%;
+	unicode-bidi: plaintext;
+}
+
+.simline-bubble:empty {
+	display: none;
+}
+
+/* Connection test. */
+.simline-check-list,
+.simline-devices {
+	margin: 0 0 12px;
+}
+
+.simline-check-list li {
+	display: flex;
+	gap: 8px;
+	align-items: baseline;
+}
+
+.simline-check-list .is-ok .dashicons {
+	color: #008a20;
+}
+
+.simline-check-list .is-bad .dashicons {
+	color: #dba617;
+}
+
+.simline-devices li {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+/* Order screen box. */
+.simline-order-result.is-ok {
+	color: #008a20;
+}
+
+.simline-order-result.is-bad {
+	color: #d63638;
+}
+
+.simline-order-texts {
+	border-top: 1px solid #f0f0f1;
+	padding-top: 8px;
+}
+
+.simline-order-texts .simline-status {
+	font-weight: 600;
+	margin-inline-end: 4px;
+}
